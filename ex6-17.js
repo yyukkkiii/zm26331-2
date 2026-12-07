@@ -6,5 +6,6 @@ document.timer17.moji17.value =
 str17.substr(0, cnt17 + 1);
 } else {
 document.timer17.moji17.value = "";}
-setTimeout("hyoji17()", 1000);}
+setTimeout("hyoji17()", 1000);
+}
 
